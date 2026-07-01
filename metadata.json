@@ -1,0 +1,6 @@
+{
+  "name": "ASCEND.HYD",
+  "description": "A premium, minimalist sports community landing page for athletes, leaders, and champions in Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
